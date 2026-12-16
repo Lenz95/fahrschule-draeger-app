@@ -69,3 +69,39 @@ h1 { margin: 0; font-size: 20px; }
 .send { width: 44px; height: 44px; border-radius: 22px; border: 0; background: var(--blue); color: #fff; display: flex; align-items: center; justify-content: center; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
 code { background: #EEF0F3; padding: 1px 4px; border-radius: 4px; }
+
+/* Version 0.2: Termine */
+h2 { margin: 4px 0 0; font-size: 16px; display: flex; align-items: center; gap: 8px; }
+.stack-s { display: flex; flex-direction: column; gap: 8px; }
+.row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.card.row { flex-direction: row; }
+.gap { gap: 8px; justify-content: flex-start; }
+.grow { flex: 1; }
+.line { padding: 10px 16px; border-top: 1px solid #EEF0F3; }
+.list > .line:first-child, .list > strong + .line { border-top: 0; }
+.pad { padding: 12px 16px; }
+.pad-x { padding: 10px 16px 0; }
+.hint { font-size: 13px; color: var(--muted); margin: 0; }
+.ok { color: var(--green); font-size: 14px; margin: 0; }
+.field select, .field textarea { border: 1px solid #C9CFD6; border-radius: 10px; padding: 10px 12px; font-size: 16px; color: var(--ink); background: #fff; font-family: inherit; }
+.field select { height: 44px; padding: 0 8px; }
+.small { min-height: 40px; height: 40px; border-radius: 10px; font-size: 14px; padding: 0 14px; border: 0; font-weight: 600; flex: none; }
+.danger { background: #A3241B; color: #fff; border: 0; border-radius: 12px; min-height: 44px; font-weight: 700; }
+.dashed { background: #fff; color: var(--blue); border: 1.5px dashed var(--blue); border-radius: 12px; min-height: 48px; font-weight: 600; }
+.link { background: none; border: 0; color: var(--blue); padding: 4px 0; text-align: left; font-size: 14px; font-weight: 600; }
+.pill { background: var(--amber); color: var(--ink); border-radius: 10px; padding: 1px 8px; font-size: 13px; }
+.status { font-size: 12px; font-weight: 700; border-radius: 8px; padding: 3px 8px; flex: none; }
+.status.pending { background: #FFF1C7; color: #6B4E00; }
+.status.accepted { background: var(--green-bg); color: var(--green); }
+.status.declined { background: #FBE3E1; color: #A3241B; }
+.status.withdrawn { background: #EEF0F3; color: var(--muted); }
+.day-strip { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; scrollbar-width: none; }
+.day { flex: none; width: 60px; display: flex; flex-direction: column; align-items: center; gap: 1px; padding: 8px 0; border-radius: 12px; border: 1px solid #D5DAE0; background: #fff; color: var(--ink); font-size: 12px; }
+.day strong { font-size: 16px; }
+.day .count { font-size: 11px; color: var(--green); font-weight: 600; }
+.day.empty .count { color: var(--muted); }
+.day.active { background: var(--ink); border-color: var(--ink); color: #fff; }
+.day.active .count { color: var(--amber); }
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.stat-btn { border: 0; text-align: left; color: var(--ink); }
+.error.card { margin: 0; }

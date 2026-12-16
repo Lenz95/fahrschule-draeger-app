@@ -5,6 +5,8 @@ import Login from './components/Login'
 import Home from './components/Home'
 import Chat from './components/Chat'
 import ProfileView from './components/ProfileView'
+import StudentBooking from './components/StudentBooking'
+import InstructorBooking from './components/InstructorBooking'
 import { Icon } from './components/Icon'
 
 type Tab = 'start' | 'termine' | 'chat' | 'profil'
@@ -77,13 +79,10 @@ export default function App() {
       </header>
 
       <main className="content">
-        {tab === 'start' && <Home profile={profile} onOpenChat={() => setTab('chat')} />}
-        {tab === 'termine' && (
-          <div className="card">
-            <span className="badge">Kommt in Version 0.2</span>
-            <p>Hier kannst du bald freie Fahrstunden buchen und Wunschtermine anfragen.</p>
-          </div>
-        )}
+        {tab === 'start' && <Home profile={profile} onOpenChat={() => setTab('chat')} onOpenTermine={() => setTab('termine')} />}
+        {tab === 'termine' && (profile.role === 'student'
+          ? <StudentBooking profile={profile} />
+          : <InstructorBooking profile={profile} />)}
         {tab === 'chat' && <Chat profile={profile} />}
         {tab === 'profil' && <ProfileView profile={profile} onChange={setProfile} />}
       </main>
