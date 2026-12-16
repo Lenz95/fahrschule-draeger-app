@@ -1,0 +1,10 @@
+// Cloudflare Workers: liefert die fertig gebaute App aus dem Ordner dist aus.
+{
+  "name": "fahrschule-draeger-app",
+  "compatibility_date": "2026-12-16",
+  "assets": {
+    "directory": "./dist/",
+    // Jede unbekannte Adresse zeigt die App (wichtig für Links aus E-Mails)
+    "not_found_handling": "single-page-application"
+  }
+}
